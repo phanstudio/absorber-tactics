@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://hand_card"]
+
+[node name="HandCard" type="Button"]
+custom_minimum_size = Vector2(110, 120)
+theme_override_font_sizes/font_size = 12
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="MoveName" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "Move Name"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="TypeIcon" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "ATK"
+horizontal_alignment = 1
+
+[node name="DamageLabel" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "25 dmg"
+horizontal_alignment = 1
+
+[node name="FrameLabel" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "8f MID"
+horizontal_alignment = 1
+
+[node name="HoverGlow" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 1, 1, 0.1)

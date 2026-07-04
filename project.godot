@@ -16,7 +16,7 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 
 config/name="Absorber Tactics"
 config/description="Turn-based 2D fighting game with absorber mechanics, multiple stances/schools, frame data combat, and Yomi-style simultaneous action selection."
-run/main_scene="res://scenes/main.tscn"
+run/main_scene="uid://chrkwkh4f8csb"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 
 [display]

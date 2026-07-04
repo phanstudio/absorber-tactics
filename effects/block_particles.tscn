@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://block_particles"]
+
+[node name="BlockParticles" type="CPUParticles2D"]
+emitting = false
+amount = 8
+lifetime = 0.4
+one_shot = true
+explosiveness = 0.95
+randomness = 0.15
+emission_shape = 1
+emission_sphere_radius = 10.0
+direction = Vector2(0, -1)
+spread = 90.0
+gravity = Vector2(0, 200)
+initial_velocity_min = 50.0
+initial_velocity_max = 120.0
+angular_velocity_min = -90.0
+angular_velocity_max = 90.0
+scale_amount_min = 2.0
+scale_amount_max = 4.0
+color = Color(0.4, 0.6, 1, 1)

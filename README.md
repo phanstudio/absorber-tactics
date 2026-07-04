@@ -10,11 +10,11 @@ Each turn, both fighters choose a move at the same time. Moves resolve based on 
 ### Type Triangle (Rock-Paper-Scissors)
 ```
   STRIKE  →  beats  →  GRAB
-    ↑                     |
-    |                     ↓
+	↑                     |
+	|                     ↓
   GUARD  ←  beaten by ←  GRAB
-    |
-    └─ blocks STRIKE (chip damage + frame advantage)
+	|
+	└─ blocks STRIKE (chip damage + frame advantage)
 ```
 
 - **Strike > Grab**: Strikes interrupt grab attempts
@@ -111,12 +111,12 @@ absorber-tactics/
 ├── scenes/
 │   └── main.tscn              # Main game scene
 └── scripts/
-    ├── main.gd                # Game manager, UI, turn flow
-    ├── move_data.gd           # MoveData class (frame data, damage, type)
-    ├── school_database.gd     # All school/move definitions
-    ├── fighter_state.gd       # Fighter runtime state
-    ├── combat_resolver.gd     # Turn resolution logic
-    └── ai_controller.gd       # AI opponent (weighted random)
+	├── main.gd                # Game manager, UI, turn flow
+	├── move_data.gd           # MoveData class (frame data, damage, type)
+	├── school_database.gd     # All school/move definitions
+	├── fighter_state.gd       # Fighter runtime state
+	├── combat_resolver.gd     # Turn resolution logic
+	└── ai_controller.gd       # AI opponent (weighted random)
 ```
 
 ## Architecture
